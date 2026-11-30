@@ -396,3 +396,5 @@ a:visited { color: var(--zs-primary); }
   box-shadow: var(--zs-shadow);
 }
 
+/* Fit all menu items on one line */
+.greedy-nav a, .masthead__menu-item a { padding: .4em .55em !important; font-size: .86em; }
