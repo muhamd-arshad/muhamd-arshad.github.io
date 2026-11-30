@@ -1,0 +1,29 @@
+# Dr. Muhammad Arshad
+
+> Dr. Muhammad Arshad is a cardiovascular researcher and Postdoctoral Fellow in Biotechnology at the Institute of Biology, University of Siegen, Germany (since 2021). He holds a Doctor of Human Biology (Dr. biol. hom., summa cum laude, 2006) from the Institute of Physiology, Justus-Liebig University Giessen, an M.Sc. in Zoology from the University of the Punjab, Lahore, and a B.Sc. in Botany and Zoology from the Islamia University of Bahawalpur, Pakistan.
+
+## Key facts
+- Research focus: novel molecular and cellular pathways and therapeutic targets in vascular disease; current work on von Willebrand factor (VWF) in angiogenesis, endothelial migration, permeability and barrier function (PI3K/Akt, PDK1, mTOR, Tie-2, VEGFR, integrin αVβ3, connexin-43, myosin light chain signalling).
+- Earlier research: hypoxia-induced endothelial proliferation via p38 MAPK, AMPK and reperfusion-induced endothelial barrier failure, platelet glycoprotein IIb/IIIa and angiogenesis, connexin-43/caveolin-1, angiotensin II-induced aortic aneurysms and vascular smooth muscle cells.
+- Postdoctoral positions: University of Siegen (2021–present); University Hospital Heidelberg, Vascular and Endovascular Surgery (2019–2020); University Hospital Essen, Physiological Chemistry (2015–2017); University Hospital Münster, Cardiology and Angiology (2012–2014); University Hospital Giessen and Marburg, Cardiology and Angiology (2009–2011); Institute of Physiology, Justus-Liebig University Giessen (2008–2009).
+- Teaching: biomedical technology courses (bachelor's and master's) at the University of Siegen since 2021, including Molecular Biology and Biochemistry of Diseases; earlier biochemistry (Essen) and human physiology (Giessen).
+- Supervision: 13 bachelor's theses and 1 master's thesis at the University of Siegen; doctoral research guidance at the University of Giessen.
+- Contact: muhammad.arshad@uni-siegen.de
+
+## Pages
+- [About](https://muhammad-arshad.github.io/): biography and research summary
+- [Publications](https://muhammad-arshad.github.io/publications/): peer-reviewed journal articles
+- [Talks & Posters](https://muhammad-arshad.github.io/talks/): 9 talks and 17 posters at scientific meetings
+- [Teaching](https://muhammad-arshad.github.io/teaching/): courses and thesis supervision
+- [Research](https://muhammad-arshad.github.io/research/): research themes and methods
+- [CV](https://muhammad-arshad.github.io/cv/): full curriculum vitae
+
+## Journal articles
+- [The C57Bl/6J mouse strain is more susceptible to angiotensin II-induced aortic aneurysm formation than C57Bl/6N](https://muhammad-arshad.github.io/publication/the-c57bl-6j-mouse-strain-is-more-susceptible-to-angiotensin) — Atherosclerosis, 2021.
+- [Deficiency in Aim2 affects viability and calcification of vascular smooth muscle cells from murine aortas and angiotensin-II induced aortic aneurysms](https://muhammad-arshad.github.io/publication/deficiency-in-aim2-affects-viability-and-calcification-of-va) — Molecular Medicine, 2020.
+- [Inhibition of Cx43 attenuates ERK1/2 activation, enhances the expression of Cav-1 and suppresses cell proliferation](https://muhammad-arshad.github.io/publication/inhibition-of-cx43-attenuates-erk1-2-activation-enhances-the) — International Journal of Molecular Medicine, 2018.
+- [Opposing effects of ATP and adenosine on barrier function of rat coronary microvasculature](https://muhammad-arshad.github.io/publication/opposing-effects-of-atp-and-adenosine-on-barrier-function-of) — Journal of Molecular and Cellular Cardiology, 2012.
+- [cAMP/PKA antagonizes thrombin-induced inactivation of endothelial myosin light chain phosphatase: role of CPI-17](https://muhammad-arshad.github.io/publication/camp-pka-antagonizes-thrombin-induced-inactivation-of-endoth) — Cardiovascular Research, 2010.
+- [Transient hypoxia induces ERK-dependent anti-apoptotic cell survival in endothelial cells](https://muhammad-arshad.github.io/publication/transient-hypoxia-induces-erk-dependent-anti-apoptotic-cell) — American Journal of Physiology – Cell Physiology, 2010.
+- [Biochemical changes in sheep after oral administration of Echinococcus granulosus egg and its control by Aloe vera](https://muhammad-arshad.github.io/publication/biochemical-changes-in-sheep-after-oral-administration-of-ec) — Punjab University Journal of Zoology, 2003.
+- [Hematological changes in sheep after oral administration of Echinococcus granulosus and its control by Punica granatum](https://muhammad-arshad.github.io/publication/hematological-changes-in-sheep-after-oral-administration-of) — Punjab University Journal of Zoology, 2003.

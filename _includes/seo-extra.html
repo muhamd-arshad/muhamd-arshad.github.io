@@ -1,0 +1,58 @@
+{% assign seo_url = site.url | append: site.baseurl %}
+{% assign a = site.author %}
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ seo_url | append: "/" | jsonify }},
+  "name": {{ page.seo_title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ seo_url | append: "/#person" | jsonify }},
+    "name": "Muhammad Arshad",
+    "honorificPrefix": "Dr.",
+    "url": {{ seo_url | append: "/" | jsonify }},
+    "image": {{ "/images/" | append: a.avatar | prepend: seo_url | jsonify }},
+    "email": {{ "mailto:" | append: a.email | jsonify }},
+    "jobTitle": "Postdoctoral Fellow, Biotechnology",
+    "description": {{ site.description | jsonify }},
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "University of Siegen", "url": "https://www.uni-siegen.de/", "department": { "@type": "Organization", "name": "Institute of Biology, Biotechnology" } },
+    "workLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Siegen", "addressCountry": "DE" } },
+    "knowsAbout": ["Cardiovascular Research", "Vascular Biology", "Angiogenesis", "Endothelial Barrier Function", "Endothelial Permeability", "von Willebrand Factor", "von Willebrand Disease", "Platelet Signalling", "Hypoxia Signalling", "Aortic Aneurysm", "Cell Signalling", "Biomedical Technology"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Justus-Liebig University Giessen", "url": "https://www.uni-giessen.de/" },
+      { "@type": "CollegeOrUniversity", "name": "University of the Punjab", "url": "https://pu.edu.pk/" },
+      { "@type": "CollegeOrUniversity", "name": "Islamia University of Bahawalpur", "url": "https://www.iub.edu.pk/" }
+    ]{% if a.orcid or a.googlescholar or a.researchgate or a.linkedin %},
+    "sameAs": [{% assign links = "" | split: "" %}{% if a.orcid %}{% assign links = links | push: a.orcid %}{% endif %}{% if a.googlescholar %}{% assign links = links | push: a.googlescholar %}{% endif %}{% if a.researchgate %}{% assign links = links | push: a.researchgate %}{% endif %}{% if a.linkedin %}{% assign li = "https://www.linkedin.com/in/" | append: a.linkedin %}{% assign links = links | push: li %}{% endif %}{% for l in links %}{{ l | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %}
+  }
+}
+</script>
+{% endif %}
+{% if page.collection == "publications" %}
+{% assign pyear = page.date | date: "%Y" %}
+{% assign doi_bare = page.doi | remove: "https://doi.org/" %}
+<meta name="citation_title" content="{{ page.title | escape }}">
+{% for au in page.authors %}<meta name="citation_author" content="{{ au | escape }}">
+{% endfor %}<meta name="citation_publication_date" content="{{ pyear }}">
+{% if page.category == "conference" %}<meta name="citation_conference_title" content="{{ page.venue | escape }}">{% else %}<meta name="citation_journal_title" content="{{ page.venue | escape }}">{% endif %}
+{% if page.doi != "" %}<meta name="citation_doi" content="{{ doi_bare }}">{% endif %}
+<meta name="citation_abstract_html_url" content="{{ page.url | prepend: seo_url }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ page.title | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "url": {{ page.url | prepend: seo_url | jsonify }},
+{% if page.doi != "" %}  "sameAs": {{ page.doi | jsonify }},
+  "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi_bare | jsonify }} },
+{% endif %}
+  "datePublished": {{ pyear | jsonify }},
+  "isPartOf": { "@type": "{% if page.category == 'conference' %}Book{% else %}Periodical{% endif %}", "name": {{ page.venue | jsonify }} },
+  "abstract": {{ page.content | split: "Abstract</h2>" | last | strip_html | strip_newlines | strip | jsonify }},
+  "author": [{% for au in page.authors %}{% if au == "Arshad, M." %}{ "@type": "Person", "name": "Muhammad Arshad", "@id": {{ seo_url | append: "/#person" | jsonify }}, "url": {{ seo_url | append: "/" | jsonify }} }{% else %}{ "@type": "Person", "name": {{ au | jsonify }} }{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+}
+</script>
+{% endif %}

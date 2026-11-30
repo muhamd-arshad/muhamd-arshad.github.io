@@ -1,0 +1,25 @@
+---
+layout: archive
+title: "Talks & Posters"
+permalink: /talks/
+author_profile: true
+description: 'Scientific talks and poster presentations by Dr. Muhammad Arshad at GTH, AHA Scientific Sessions, the German Cardiac Society and other meetings.'
+---
+
+{% include base_path %}
+
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign groups = "talk|Talks,poster|Posters" | split: "," %}
+{% for g in groups %}
+{% assign parts = g | split: "|" %}
+<h2>{{ parts[1] }}</h2>
+{% for post in talks %}{% if post.category == parts[0] %}
+<div class="list__item">
+  <article class="archive__item">
+    <h3 class="archive__item-title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a></h3>
+    <p style="font-size: smaller">{{ post.authors_str }}</p>
+    <p><i>{{ post.venue_html | default: post.venue }}</i>, {{ post.location }} ({{ post.dates }})</p>
+  </article>
+</div>
+{% endif %}{% endfor %}
+{% endfor %}
