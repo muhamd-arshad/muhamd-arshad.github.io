@@ -22,9 +22,3 @@ description: 'Journal article by Wortmann, M., Arshad, M., Hakimi, M. et al. (20
   <a href="https://doi.org/10.1186/s10020-020-00212-z" class="btn btn--primary">Access paper here</a>
   <p class="page__taxonomy"><strong><i class="fa fa-fw fa-folder-open" aria-hidden="true"></i> Categories:</strong> <a href="/categories/#journal" class="page__taxonomy-item" rel="tag">journal</a></p>
 </div>
-
-## Abstract
-
-<!-- ABSTRACT -->
-
-<!-- FIGURE -->
