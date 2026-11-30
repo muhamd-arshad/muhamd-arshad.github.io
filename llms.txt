@@ -10,6 +10,12 @@
 - Supervision: 13 bachelor's theses and 1 master's thesis at the University of Siegen; doctoral research guidance at the University of Giessen.
 - Contact: muhammad.arshad@uni-siegen.de
 
+## Profiles
+- Website: https://muhamd-arshad.github.io/
+- ORCID: https://orcid.org/0000-0001-8069-1371
+- ResearchGate: https://www.researchgate.net/profile/Muhammad-Arshad-79
+- LinkedIn: https://www.linkedin.com/in/dr-muhammad-arshad-66827a149/
+
 ## Pages
 - [About](https://muhamd-arshad.github.io/): biography and research summary
 - [Publications](https://muhamd-arshad.github.io/publications/): peer-reviewed journal articles
