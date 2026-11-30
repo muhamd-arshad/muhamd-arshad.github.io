@@ -12,9 +12,9 @@ title                    : "Dr. Muhammad Arshad"
 title_separator          : "-"
 name                     : &name "Dr. Muhammad Arshad"
 description              : &description "Dr. Muhammad Arshad – cardiovascular researcher in vascular biology, angiogenesis and endothelial barrier function; postdoctoral fellow, University of Siegen."
-url                      : https://muhammad-arshad.github.io
+url                      : https://muhamd-arshad.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "muhammad-arshad/muhammad-arshad.github.io"
+repository               : "muhamd-arshad/muhamd-arshad.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.

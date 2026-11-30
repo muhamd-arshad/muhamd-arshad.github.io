@@ -11,19 +11,19 @@
 - Contact: muhammad.arshad@uni-siegen.de
 
 ## Pages
-- [About](https://muhammad-arshad.github.io/): biography and research summary
-- [Publications](https://muhammad-arshad.github.io/publications/): peer-reviewed journal articles
-- [Talks & Posters](https://muhammad-arshad.github.io/talks/): 9 talks and 17 posters at scientific meetings
-- [Teaching](https://muhammad-arshad.github.io/teaching/): courses and thesis supervision
-- [Research](https://muhammad-arshad.github.io/research/): research themes and methods
-- [CV](https://muhammad-arshad.github.io/cv/): full curriculum vitae
+- [About](https://muhamd-arshad.github.io/): biography and research summary
+- [Publications](https://muhamd-arshad.github.io/publications/): peer-reviewed journal articles
+- [Talks & Posters](https://muhamd-arshad.github.io/talks/): 9 talks and 17 posters at scientific meetings
+- [Teaching](https://muhamd-arshad.github.io/teaching/): courses and thesis supervision
+- [Research](https://muhamd-arshad.github.io/research/): research themes and methods
+- [CV](https://muhamd-arshad.github.io/cv/): full curriculum vitae
 
 ## Journal articles
-- [The C57Bl/6J mouse strain is more susceptible to angiotensin II-induced aortic aneurysm formation than C57Bl/6N](https://muhammad-arshad.github.io/publication/the-c57bl-6j-mouse-strain-is-more-susceptible-to-angiotensin) — Atherosclerosis, 2021.
-- [Deficiency in Aim2 affects viability and calcification of vascular smooth muscle cells from murine aortas and angiotensin-II induced aortic aneurysms](https://muhammad-arshad.github.io/publication/deficiency-in-aim2-affects-viability-and-calcification-of-va) — Molecular Medicine, 2020.
-- [Inhibition of Cx43 attenuates ERK1/2 activation, enhances the expression of Cav-1 and suppresses cell proliferation](https://muhammad-arshad.github.io/publication/inhibition-of-cx43-attenuates-erk1-2-activation-enhances-the) — International Journal of Molecular Medicine, 2018.
-- [Opposing effects of ATP and adenosine on barrier function of rat coronary microvasculature](https://muhammad-arshad.github.io/publication/opposing-effects-of-atp-and-adenosine-on-barrier-function-of) — Journal of Molecular and Cellular Cardiology, 2012.
-- [cAMP/PKA antagonizes thrombin-induced inactivation of endothelial myosin light chain phosphatase: role of CPI-17](https://muhammad-arshad.github.io/publication/camp-pka-antagonizes-thrombin-induced-inactivation-of-endoth) — Cardiovascular Research, 2010.
-- [Transient hypoxia induces ERK-dependent anti-apoptotic cell survival in endothelial cells](https://muhammad-arshad.github.io/publication/transient-hypoxia-induces-erk-dependent-anti-apoptotic-cell) — American Journal of Physiology – Cell Physiology, 2010.
-- [Biochemical changes in sheep after oral administration of Echinococcus granulosus egg and its control by Aloe vera](https://muhammad-arshad.github.io/publication/biochemical-changes-in-sheep-after-oral-administration-of-ec) — Punjab University Journal of Zoology, 2003.
-- [Hematological changes in sheep after oral administration of Echinococcus granulosus and its control by Punica granatum](https://muhammad-arshad.github.io/publication/hematological-changes-in-sheep-after-oral-administration-of) — Punjab University Journal of Zoology, 2003.
+- [The C57Bl/6J mouse strain is more susceptible to angiotensin II-induced aortic aneurysm formation than C57Bl/6N](https://muhamd-arshad.github.io/publication/the-c57bl-6j-mouse-strain-is-more-susceptible-to-angiotensin) — Atherosclerosis, 2021.
+- [Deficiency in Aim2 affects viability and calcification of vascular smooth muscle cells from murine aortas and angiotensin-II induced aortic aneurysms](https://muhamd-arshad.github.io/publication/deficiency-in-aim2-affects-viability-and-calcification-of-va) — Molecular Medicine, 2020.
+- [Inhibition of Cx43 attenuates ERK1/2 activation, enhances the expression of Cav-1 and suppresses cell proliferation](https://muhamd-arshad.github.io/publication/inhibition-of-cx43-attenuates-erk1-2-activation-enhances-the) — International Journal of Molecular Medicine, 2018.
+- [Opposing effects of ATP and adenosine on barrier function of rat coronary microvasculature](https://muhamd-arshad.github.io/publication/opposing-effects-of-atp-and-adenosine-on-barrier-function-of) — Journal of Molecular and Cellular Cardiology, 2012.
+- [cAMP/PKA antagonizes thrombin-induced inactivation of endothelial myosin light chain phosphatase: role of CPI-17](https://muhamd-arshad.github.io/publication/camp-pka-antagonizes-thrombin-induced-inactivation-of-endoth) — Cardiovascular Research, 2010.
+- [Transient hypoxia induces ERK-dependent anti-apoptotic cell survival in endothelial cells](https://muhamd-arshad.github.io/publication/transient-hypoxia-induces-erk-dependent-anti-apoptotic-cell) — American Journal of Physiology – Cell Physiology, 2010.
+- [Biochemical changes in sheep after oral administration of Echinococcus granulosus egg and its control by Aloe vera](https://muhamd-arshad.github.io/publication/biochemical-changes-in-sheep-after-oral-administration-of-ec) — Punjab University Journal of Zoology, 2003.
+- [Hematological changes in sheep after oral administration of Echinococcus granulosus and its control by Punica granatum](https://muhamd-arshad.github.io/publication/hematological-changes-in-sheep-after-oral-administration-of) — Punjab University Journal of Zoology, 2003.
